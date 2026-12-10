@@ -21,7 +21,7 @@ export default function Page() {
       <section className="hero" style={{ paddingBottom: 16 }}>
         <span className="eyebrow">Gerencia de Tecnología e Innovación</span>
         <h1 className="gradient-text">Comité de Gerentes</h1>
-        <p className="sub">Reporte de cierre — Octubre 2026</p>
+        <p className="sub">Reporte de cierre — Noviembre 2026</p>
       </section>
 
       <section className="block" id="resumen" style={{ paddingTop: 16, paddingBottom: 24 }}>
@@ -115,7 +115,7 @@ export default function Page() {
                 <td>Municipalidad de Antofagasta</td>
                 <td>Cuentas Básicas</td>
                 <td><span className="badge b-inactivo">Postergado</span></td>
-                <td>30 de Octubre</td>
+                <td>Sin fecha</td>
               </tr>
               <tr>
                 <td>Municipalidad de Taltal</td>
@@ -138,8 +138,13 @@ export default function Page() {
               <tr>
                 <td>Beasociados SPA</td>
                 <td>Proyecto de infraestructura</td>
-                <td><span className="badge b-standby">Propuesta Entregada</span></td>
-                <td>Noviembre 2026</td>
+                <td>
+                  <span className="badge b-standby">Propuesta Entregada</span>
+                  <span style={{ display: 'block', fontSize: '11px', color: 'var(--muted)', marginTop: '4px', lineHeight: 1.3 }}>
+                    (Cliente espera segunda propuesta con valor mas bajo de servidor)
+                  </span>
+                </td>
+                <td>Sin fecha</td>
               </tr>
               <tr>
                 <td>Exser</td>
@@ -157,13 +162,7 @@ export default function Page() {
                 <td>Hospital Militar</td>
                 <td>Administración y monitoreo Soporte Usuarios </td>
                 <td><span className="badge b-standby">Presentar Prototipo</span></td>
-                <td>Postergado por cliente</td>
-              </tr>
-              <tr>
-                <td>Hospital Militar</td>
-                <td>Departamento de Ingeniería Biomédica</td>
-                <td><span className="badge b-standby">En espera fecha reunión</span></td>
-                <td>-</td>
+                <td>Martes 15(15:00 horas)</td>
               </tr>
             </tbody>
           </table>
@@ -174,7 +173,7 @@ export default function Page() {
         <div className="section-head" style={{ alignItems: 'flex-start' }}>
           <span className="bar" style={{ marginTop: 4 }}></span>
           <div>
-            <h2>Ejecuciones Octubre 2026</h2>
+            <h2>Ejecuciones Noviembre 2026</h2>
             <p style={{ margin: '4px 0 0', fontSize: '15px', color: 'var(--muted)', fontWeight: 500 }}>
               Principales entregables del mes
             </p>
@@ -184,7 +183,7 @@ export default function Page() {
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: 16, marginBottom: 28 }}>
           {[
             { value: '10', label: 'Iniciativas Planificadas', color: '#5e9d72' },
-            { value: '9', label: 'Entregadas', color: '#322590' },
+            { value: '9 ??', label: 'Entregadas', color: '#322590' },
             { value: '3', label: 'Casos con mejoras', color: '#c34253' },
             { value: '1', label: 'No realizado', color: '#d9ac4a' },
           ].map((item) => (
@@ -226,160 +225,6 @@ export default function Page() {
               </div>
             </div>
           ))}
-        </div>
-        <div className="roadmap-grid">
-          <div className="rm-card">
-            <h4>Sitio Ofimundo</h4>
-            <ul className="hito-list">
-              <li>Cambio de contenido salas colaborativas</li>
-              <li>Mejoras en agente</li>
-              <li>QA </li>
-              <li>Paso a produccion </li>
-            </ul>
-            <div className="weeks">
-              <span className="week ">S1</span>
-              <span className="week on">S2</span>
-              <span className="week on ">S3</span>
-              <span className="week on">S4</span>
-            </div>
-          </div>
-          <div className="rm-card">
-            <h4>Sitio Dreamtec</h4>
-            <ul className="hito-list">
-              <li>Desarrollo modulo cupones </li>
-              <li>Administración sección de marcas </li>
-              <li>Actualiza página de garantia y devoluciones</li>
-              <li>Actualiza página terminos y condiciones</li>
-              <li>Desarrollo interfaz sección de marcas</li>
-              <li>Paso a QA</li>
-
-            </ul>
-            <div className="weeks">
-              <span className="week">S1</span>
-              <span className="week">S2</span>
-              <span className="week on">S3</span>
-              <span className="week">S4</span>
-            </div>
-          </div>
-          <div className="rm-card">
-            <h4>Cambios de usuarios</h4>
-            <ul className="hito-list">
-              <li>Ajustes en codigo reporte Tecnicos</li>
-              <li>Paso a producción</li>
-            </ul>
-            <div className="weeks">
-              <span className="week">S1</span>
-              <span className="week on">S2</span>
-              <span className="week on">S3</span>
-              <span className="week">S4</span>
-            </div>
-          </div>
-          <div className="rm-card">
-            <h4>Facturas de cortesia</h4>
-            <ul className="hito-list">
-              <li>Implementación UAT usuarios</li>
-              <li>Segundo ciclo QA</li>
-              <li>Paso a producción</li>
-            </ul>
-            <div className="weeks">
-              <span className="week ">S1</span>
-              <span className="week ">S2</span>
-              <span className="week on ">S3</span>
-              <span className="week ">S4</span>
-            </div>
-          </div>
-
-          <div className="rm-card">
-            <h4>Reemplazo electroneek ECR(*)</h4>
-            <ul className="hito-list">
-              <li>Desarrollo funcionalidad</li>
-              <li>QA</li>
-              <li>Paso a producción</li>
-            </ul>
-            <div className="weeks">
-              <span className="week on ">S1</span>
-              <span className="week on">S2</span>
-              <span className="week">S3</span>
-              <span className="week">S4</span>
-            </div>
-          </div>
-
-          <div className="rm-card">
-            <h4> ECR Finiquitos</h4>
-            <ul className="hito-list">
-              <li>Integración Captura Estados DT</li>
-              <li>En ejecución manual y prueba cliente </li>
-            </ul>
-            <div className="weeks">
-              <span className="week">S1</span>
-              <span className="week">S2</span>
-              <span className="week on">S3</span>
-              <span className="week ">S4</span>
-            </div>
-          </div>
-          <div className="rm-card">
-            <h4>WhatsApp</h4>
-            <ul className="hito-list">
-              <li>Paso a producción</li>
-            </ul>
-            <div className="weeks">
-              <span className="week">S1</span>
-              <span className="week">S2</span>
-              <span className="week ">S3</span>
-              <span className="week on">S4</span>
-            </div>
-          </div>
-          <div className="rm-card">
-            <h4>Workflow Seguimiemto Comercial(*)</h4>
-            <ul className="hito-list">
-              <li>Desarrollo</li>
-              <li>QA</li>
-              <li>Paso a Marcha blanca </li>
-            </ul>
-            <div className="weeks">
-              <span className="week">S1</span>
-              <span className="week on">S2</span>
-              <span className="week on">S3</span>
-              <span className="week">S4</span>
-            </div>
-          </div>
-          <div className="rm-card">
-            <h4>Integración NDD(*)</h4>
-            <ul className="hito-list">
-              <li>QA de integración de contadores</li>
-              <li>En proceso inyección de alertas</li>
-            </ul>
-            <div className="weeks">
-              <span className="week on">S1</span>
-              <span className="week ">S2</span>
-              <span className="week ">S3</span>
-              <span className="week ">S4</span>
-            </div>
-          </div>
-          <div className="rm-card">
-            <h4>Gestión de Ticket Zonas Extremas</h4>
-            <ul className="hito-list">
-              <li>Pendiente información </li>
-            </ul>
-            <div className="weeks">
-              <span className="week">S1</span>
-              <span className="week">S2</span>
-              <span className="week">S3</span>
-              <span className="week">S4</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="block" id="roadmap-octubre">
-        <div className="section-head" style={{ alignItems: 'flex-start' }}>
-          <span className="bar" style={{ marginTop: 4 }}></span>
-          <div>
-            <h2>Roadmap Noviembre 2026</h2>
-            <p style={{ margin: '4px 0 0', fontSize: '15px', color: 'var(--muted)', fontWeight: 500 }}>
-              Iniciativas propuestas
-            </p>
-          </div>
         </div>
         <div className="roadmap-grid">
           <div className="rm-card">
@@ -527,6 +372,129 @@ export default function Page() {
         </div>
       </section>
 
+      <section className="block" id="roadmap-octubre">
+        <div className="section-head" style={{ alignItems: 'flex-start' }}>
+          <span className="bar" style={{ marginTop: 4 }}></span>
+          <div>
+            <h2>Roadmap Diciembre 2026</h2>
+            <p style={{ margin: '4px 0 0', fontSize: '15px', color: 'var(--muted)', fontWeight: 500 }}>
+              Iniciativas propuestas
+            </p>
+          </div>
+        </div>
+        <div className="roadmap-grid">
+          <div className="rm-card">
+            <h4>Reemplazo electroneek ECR(*)</h4>
+            <ul className="hito-list">
+              <li>Funcionalidad de gatillo del proceso sin Electroneek</li>
+            </ul>
+            <div className="weeks">
+              <span className="week">S1</span>
+              <span className="week on">S2</span>
+              <span className="week on">S3</span>
+              <span className="week on">S4</span>
+            </div>
+          </div>
+
+          <div className="rm-card">
+            <h4>Workflow Seguimiento Comercial</h4>
+            <ul className="hito-list">
+              <li>Aprobación cliente</li>
+            </ul>
+            <div className="weeks">
+              <span className="week ">S1</span>
+              <span className="week ">S2</span>
+              <span className="week on">S3</span>
+              <span className="week ">S4</span>
+            </div>
+          </div>
+
+          <div className="rm-card">
+            <h4>Plan de cuentas(*)</h4>
+            <ul className="hito-list">
+              <li>Levantamiento y analisis</li>
+              <li>Reunión area comercial</li>
+            </ul>
+            <div className="weeks">
+              <span className="week">S1</span>
+              <span className="week">S2</span>
+              <span className="week on">S3</span>
+              <span className="week on">S4</span>
+            </div>
+          </div>
+          <div className="rm-card">
+            <h4>Gestión de ticket zonas extremas (*)</h4>
+            <ul className="hito-list">
+              <li>Implementación </li>
+              <li>Paso a producción</li>
+            </ul>
+            <div className="weeks">
+              <span className="week">S1</span>
+              <span className="week ">S2</span>
+              <span className="week on">S3</span>
+              <span className="week">S4</span>
+            </div>
+          </div>
+
+          <div className="rm-card">
+            <h4>Centinella</h4>
+            <ul className="hito-list">
+              <li>Implementación infraestructura</li>
+              <li>Diseño </li>
+              <li>Desarrollo matriz de cumplimiento </li>
+            </ul>
+            <div className="weeks">
+              <span className="week on">S1</span>
+              <span className="week on">S2</span>
+              <span className="week on">S3</span>
+              <span className="week on">S4</span>
+            </div>
+          </div>
+
+          <div className="rm-card">
+            <h4>Sitio Hiway</h4>
+            <ul className="hito-list">
+              <li>Desarrollo</li>
+              <li>QA</li>
+            </ul>
+            <div className="weeks">
+              <span className="week ">S1</span>
+              <span className="week on ">S2</span>
+              <span className="week ">S3</span>
+              <span className="week on ">S4</span>
+            </div>
+          </div>
+
+          <div className="rm-card">
+            <h4>Sitio Dreamtec</h4>
+            <ul className="hito-list">
+              <li>Paso a producción de lo aprobado en QA</li>
+              <li>Desarrollo de priorizaciones</li>
+              <li>QA</li>
+            </ul>
+            <div className="weeks">
+              <span className="week">S1</span>
+              <span className="week">S2</span>
+              <span className="week">S3</span>
+              <span className="week on">S4</span>
+            </div>
+          </div>
+          <div className="rm-card">
+            <h4>Seguimiento despachos / N.req.</h4>
+            <ul className="hito-list">
+              <li>Paso a producción</li>
+              <li>Aprobación del cliente</li>
+            </ul>
+            <div className="weeks">
+              <span className="week">S1</span>
+              <span className="week on">S2</span>
+              <span className="week ">S3</span>
+              <span className="week ">S4</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section className="block" id="infra">
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12 }}>
           <span style={{ fontSize: '12px', fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase', color: 'var(--muted)', background: 'var(--bg-soft)', padding: '4px 10px', borderRadius: '6px', border: '1px solid var(--line)' }}>
@@ -540,7 +508,7 @@ export default function Page() {
 
         <h3 style={{ fontSize: '18px', fontWeight: 800, color: 'var(--navy)', marginTop: 12, marginBottom: 16, display: 'flex', alignItems: 'center', gap: 8 }}>
           <span style={{ width: 8, height: 8, borderRadius: '50%', background: 'var(--magenta)', display: 'inline-block' }}></span>
-          Octubre 2026
+          Noviembre 2026
         </h3>
 
         <div className="cards" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', marginBottom: 28 }}>
@@ -594,6 +562,9 @@ export default function Page() {
             </div>
             <p style={{ margin: 0, fontSize: 13, lineHeight: 1.4, color: 'var(--muted)' }}>
               Definición de arquitectura y seguridad
+            </p>
+            <p style={{ margin: 0, fontSize: 13, lineHeight: 1.4, color: 'var(--muted)' }}>
+              Implementación de infraestructura
             </p>
           </div>
         </div>
