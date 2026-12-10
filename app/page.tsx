@@ -183,9 +183,9 @@ export default function Page() {
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: 16, marginBottom: 28 }}>
           {[
             { value: '10', label: 'Iniciativas Planificadas', color: '#5e9d72' },
-            { value: '9 ??', label: 'Entregadas', color: '#322590' },
-            { value: '3', label: 'Casos con mejoras', color: '#c34253' },
-            { value: '1', label: 'No realizado', color: '#d9ac4a' },
+            { value: '6', label: 'Entregadas', color: '#322590' },
+            { value: '2', label: 'Casos con mejoras', color: '#c34253' },
+            { value: '2', label: 'No realizado', color: '#d9ac4a' },
           ].map((item) => (
             <div
               key={item.label}
@@ -241,7 +241,7 @@ export default function Page() {
           </div>
 
           <div className="rm-card">
-            <h4>Workflow Seguimiemto Comercial</h4>
+            <h4>Workflow Seguimiento Comercial</h4>
             <ul className="hito-list">
               <li>Aplicar observaciones de la marcha blanca</li>
               <li>QA</li>
@@ -423,7 +423,7 @@ export default function Page() {
             </div>
           </div>
           <div className="rm-card">
-            <h4>Gestión de ticket zonas extremas (*)</h4>
+            <h4>Gestión de ticket zonas extremas</h4>
             <ul className="hito-list">
               <li>Implementación </li>
               <li>Paso a producción</li>
@@ -454,27 +454,27 @@ export default function Page() {
           <div className="rm-card">
             <h4>Sitio Hiway</h4>
             <ul className="hito-list">
-              <li>Desarrollo</li>
-              <li>QA</li>
+              <li>Qa tecnico</li>
+              <li>QA funcional</li>
+              <li>Pruebas de seguridad</li>
             </ul>
             <div className="weeks">
               <span className="week ">S1</span>
               <span className="week on ">S2</span>
-              <span className="week ">S3</span>
-              <span className="week on ">S4</span>
+              <span className="week on ">S3</span>
+              <span className="week ">S4</span>
             </div>
           </div>
 
           <div className="rm-card">
             <h4>Sitio Dreamtec</h4>
             <ul className="hito-list">
-              <li>Paso a producción de lo aprobado en QA</li>
               <li>Desarrollo de priorizaciones</li>
               <li>QA</li>
             </ul>
             <div className="weeks">
               <span className="week">S1</span>
-              <span className="week">S2</span>
+              <span className="week on">S2</span>
               <span className="week">S3</span>
               <span className="week on">S4</span>
             </div>
@@ -482,7 +482,6 @@ export default function Page() {
           <div className="rm-card">
             <h4>Seguimiento despachos / N.req.</h4>
             <ul className="hito-list">
-              <li>Paso a producción</li>
               <li>Aprobación del cliente</li>
             </ul>
             <div className="weeks">
