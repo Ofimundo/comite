@@ -183,9 +183,9 @@ export default function Page() {
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: 16, marginBottom: 28 }}>
           {[
             { value: '10', label: 'Iniciativas Planificadas', color: '#5e9d72' },
-            { value: '6', label: 'Entregadas', color: '#322590' },
-            { value: '2', label: 'Casos con mejoras', color: '#c34253' },
-            { value: '2', label: 'No realizado', color: '#d9ac4a' },
+            { value: '7', label: 'Entregadas', color: '#322590' },
+            { value: '1', label: 'Casos con mejoras', color: '#c34253' },
+            { value: '3', label: 'No realizado', color: '#d9ac4a' },
           ].map((item) => (
             <div
               key={item.label}
@@ -410,7 +410,7 @@ export default function Page() {
           </div>
 
           <div className="rm-card">
-            <h4>Plan de cuentas(*)</h4>
+            <h4>Plan de cuentas</h4>
             <ul className="hito-list">
               <li>Levantamiento y analisis</li>
               <li>Reunión area comercial</li>
@@ -439,9 +439,8 @@ export default function Page() {
           <div className="rm-card">
             <h4>Centinella</h4>
             <ul className="hito-list">
-              <li>Implementación infraestructura</li>
-              <li>Diseño </li>
-              <li>Desarrollo matriz de cumplimiento </li>
+              <li>Desarrollo matriz de cumplimiento</li>
+              <li>Desarrollo Dashboard(4)</li>
             </ul>
             <div className="weeks">
               <span className="week on">S1</span>
@@ -454,7 +453,7 @@ export default function Page() {
           <div className="rm-card">
             <h4>Sitio Hiway</h4>
             <ul className="hito-list">
-              <li>Qa tecnico</li>
+              <li>QA técnico</li>
               <li>QA funcional</li>
               <li>Pruebas de seguridad</li>
             </ul>
@@ -489,6 +488,48 @@ export default function Page() {
               <span className="week on">S2</span>
               <span className="week ">S3</span>
               <span className="week ">S4</span>
+            </div>
+          </div>
+          <div className="rm-card">
+            <h4>Automatización P.Interno de Ingreso y Desvinculación</h4>
+            <ul className="hito-list">
+              <li>Ajuste formulario</li>
+              <li>Desarrollo</li>
+              <li>QA técnico</li>
+              <li>QA Funcional</li>
+            </ul>
+            <div className="weeks">
+              <span className="week">S1</span>
+              <span className="week ">S2</span>
+              <span className="week on">S3</span>
+              <span className="week on">S4</span>
+            </div>
+          </div>
+          <div className="rm-card">
+            <h4>Prototipo Monitoreos Area Soporte OSMIL</h4>
+            <ul className="hito-list">
+              <li>Ajustar prototipo</li>
+              <li>Revisión con cliente</li>
+            </ul>
+            <div className="weeks">
+              <span className="week">S1</span>
+              <span className="week ">S2</span>
+              <span className="week on">S3</span>
+              <span className="week on">S4</span>
+            </div>
+          </div>
+          <div className="rm-card">
+            <h4>Sitio web de Global Horizon</h4>
+            <ul className="hito-list">
+              <li>Analisis de requerimientos</li>
+              <li>Diseño</li>
+              <li>Desarrollo</li>
+            </ul>
+            <div className="weeks">
+              <span className="week">S1</span>
+              <span className="week ">S2</span>
+              <span className="week on">S3</span>
+              <span className="week on">S4</span>
             </div>
           </div>
         </div>
