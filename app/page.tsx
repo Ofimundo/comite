@@ -11,8 +11,8 @@ export default function Page() {
             <a href="#resumen">Resumen</a>
             <a href="#servicios">Servicios</a>
             <a href="#propuestas">Prospectos &amp; Propuestas</a>
-            <a href="#ejecuciones-septiembre">Ejecuciones Octubre</a>
-            <a href="#roadmap-octubre">Roadmap Noviembre</a>
+            <a href="#ejecuciones-septiembre">Ejecuciones Noviembre</a>
+            <a href="#roadmap-octubre">Roadmap Diciembre</a>
             <a href="#infra">Infraestructura</a>
           </nav>
         </div>
