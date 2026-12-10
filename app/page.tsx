@@ -147,12 +147,6 @@ export default function Page() {
                 <td>Sin fecha</td>
               </tr>
               <tr>
-                <td>Exser</td>
-                <td>Proyectos de infraestructura</td>
-                <td><span className="badge b-standby">Propuesta Entregada</span></td>
-                <td>Octubre 2026</td>
-              </tr>
-              <tr>
                 <td>Sodexo</td>
                 <td>Digitalización de documentos</td>
                 <td><span className="badge b-standby">Standby</span></td>
@@ -506,7 +500,7 @@ export default function Page() {
             </div>
           </div>
           <div className="rm-card">
-            <h4>Prototipo Monitoreos Area Soporte OSMIL</h4>
+            <h4>Prototipo Monitoreos Area Soporte HOSMIL</h4>
             <ul className="hito-list">
               <li>Ajustar prototipo</li>
               <li>Revisión con cliente</li>
@@ -519,7 +513,7 @@ export default function Page() {
             </div>
           </div>
           <div className="rm-card">
-            <h4>Sitio web de Global Horizon</h4>
+            <h4>Sitio web Global Horizon</h4>
             <ul className="hito-list">
               <li>Analisis de requerimientos</li>
               <li>Diseño</li>
@@ -617,7 +611,7 @@ export default function Page() {
             alt="Logo"
           />
           <h3 className="gradient-text">Muchas gracias</h3>
-          <p>Por su atención al reporte de cierre Octubre 2026.</p>
+          <p>Por su atención al reporte de cierre Noviembre 2026.</p>
           <small>Ofimundo · Tu transformación, nuestra pasión</small>
         </div>
       </footer>
